@@ -1,77 +1,46 @@
-# 🎮 Entorno 3D Interactivo con Three.js
+# 🎮 Escenario 3D Interactivo con Three.js (FPS)
 
-Este proyecto presenta una aplicación web que permite explorar un **entorno tridimensional interactivo** utilizando la librería **Three.js**.
+## 📌 Descripción
+Este proyecto consiste en el desarrollo de un escenario 3D interactivo utilizando la librería Three.js. Se implementa un sistema de control tipo FPS (First Person Shooter), permitiendo al usuario desplazarse dentro del entorno virtual mediante el uso del teclado y el mouse.
 
-El usuario puede desplazarse dentro del escenario mediante controles **FPS (First Person Shooter)** y experimentar un sistema de **detección de colisiones optimizado mediante Octree**.
-
-La aplicación está desarrollada como una demostración de interacción en ambientes virtuales utilizando **JavaScript, Three.js y Bootstrap 5**.
-
----
-
-## 🚀 Características
-
-* Navegación en **primera persona (FPS)**
-* Control mediante **teclado y mouse**
-* Simulación de **física básica**
-* **Detección de colisiones con Octree**
-* Interfaz web moderna con **Bootstrap 5**
-* Página principal con introducción y acceso al demo
+El objetivo principal es simular la interacción en un ambiente 3D, integrando modelos descargados y aplicando controles similares a los de un videojuego.
 
 ---
 
-## 🖥️ Tecnologías utilizadas
-
-* **Three.js** – Renderizado de gráficos 3D en el navegador
-* **JavaScript** – Lógica de interacción
-* **HTML5** – Estructura de la aplicación
-* **CSS3** – Estilos visuales
-* **Bootstrap 5** – Diseño responsive
-* **UIverse** – Componentes visuales
+## 🎯 Objetivo
+Desarrollar una aplicación web que permita implementar un ambiente virtual 3D con controles FPS, integrando modelos 3D y utilizando tecnologías basadas en WebGL.
 
 ---
 
----
-4. Presionar el botón **"Ejecutar demo"** para acceder al entorno 3D.
+## 🛠️ Tecnologías utilizadas
+- JavaScript
+- Three.js
+- WebGL
+- HTML5
+- CSS3
 
 ---
 
-## 🎮 Controles del demo
-
-| Control | Acción               |
-| ------- | -------------------- |
-| W       | Avanzar              |
-| S       | Retroceder           |
-| A       | Mover a la izquierda |
-| D       | Mover a la derecha   |
-| Mouse   | Girar la cámara      |
-| Click   | Interactuar          |
-
----
-
-## 📸 Vista del proyecto
-
-La aplicación permite explorar un entorno 3D con perspectiva en primera persona.
+## 🎮 Funcionalidades
+- Movimiento en primera persona (FPS)
+- Control con teclado (W, A, S, D)
+- Control de cámara con mouse
+- Integración de modelos 3D externos
+- Renderizado en tiempo real
 
 ---
 
 ## 👩‍💻 Autor
+- Nombre: [Arely Tellez Salas]
+- Carrera: Ingeniería en Tecnologías de la Información
+- Materia: [Desarrollo de soluciones en ambientes virtuales]
 
-**Arely Telles Salas N.C 22200791**
-Tecnológico Nacional de México Campus Pachuca 
-Ingeniería en Tecnologías de la Información y Comunicaciones
+---
+
+## 📅 Fecha
+[17 de Marzo 2026]
 
 ---
 
-## 📚 Propósito académico
-
-Este proyecto fue desarrollado como parte de la asignatura:
-
-**Desarrollo de Soluciones en Ambientes Virtuales**
-
-con el objetivo de comprender el funcionamiento de:
-
-* motores gráficos en la web
-* navegación en entornos 3D
-* optimización espacial mediante Octree
-
----
+## 📚 Notas
+Este proyecto se realizó como parte de la actividad **2.5 Escenarios 3D interactivos**, con el fin de aplicar conocimientos sobre gráficos en 3D y desarrollo web interactivo.
